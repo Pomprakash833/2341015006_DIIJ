@@ -1,0 +1,9 @@
+Test,AvgTimeMs,ThroughputOpsPerSec,Runs,OpsPerRun
+"Single executeUpdate()",12.83,7794,5,100
+"executeBatch()",7.46,13408,5,100
+"Full Table Scan (isbn LIKE)",1.99,50204,5,100
+"Indexed Lookup (isbn =)",1.51,66159,5,100
+"Statement (dynamic SQL)",7.84,12762,5,100
+"PreparedStatement (pre-compiled)",2.99,33394,5,100
+"Per-Op Commit (autoCommit=true)",16.30,6137,5,100
+"Batch Commit (single commit)",5.04,19838,5,100
